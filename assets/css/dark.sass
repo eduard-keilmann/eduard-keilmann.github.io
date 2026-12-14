@@ -21,12 +21,8 @@ body, body > header, body > footer
   box-shadow: 0 0 0 1px lighten($dark, 8%)
 {% endif %}
 
-.site-controls > nav
-  background-color: var(--red-text-background)
-  border-radius: 0.25rem
-
 {% if site.dark_heading_backdrop == true %}
-.dark-heading-backdrop :is(body > header > .title, article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty))
+.dark-heading-backdrop :is(.site-controls > nav, body > header > .title, article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty))
   background-color: var(--red-text-background)
   border-radius: 0.25rem
 {% endif %}
