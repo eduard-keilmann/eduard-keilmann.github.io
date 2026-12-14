@@ -21,7 +21,6 @@ body > header, body > footer
 @media (prefers-color-scheme: dark)
   html
     background: darken($dark, 4%)
-  body > header, body > footer
-    background: $dark
   body, body > header, body > footer
+    background: lighten($dark, lightness($dark) * 0.1)
     box-shadow: 0 0 0 1px lighten($dark, 8%)
