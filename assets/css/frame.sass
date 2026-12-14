@@ -3,6 +3,8 @@
 
 @import index, font, basic, layout, classes
 
+$frame-bar-background: change-color($dark, $lightness: lightness(#eeeeee))
+
 html
   background: lighten($dark, 70%)
   padding: 0 calc(38% - 22em)
@@ -11,8 +13,14 @@ body
   box-shadow: 0 0 .3em lighten($dark, 65%)
 
 body > header, body > footer
-  background: change-color($dark, $lightness: lightness(#eeeeee))
+  background: $frame-bar-background
   color: $dark
+
+@media (max-width: 60em)
+  body
+    // Safari uses the underlying color outside the page. Keep the visible content white.
+    background-color: $frame-bar-background
+    background-image: linear-gradient($light, $light)
 
 @media (min-width: 32em)
   body > header, body > article, body > footer
