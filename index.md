@@ -37,7 +37,7 @@ layout: page
 
 I’m Eduard Keilmann, an astrophysicist exploring these questions in the Milky Way and nearby galaxies. I’m currently a postdoctoral researcher in Dominik Riechers’ group at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
 
-In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)** managed by Caltech (California Institute of Technology) in Pasadena, California, where I’ll work with Paul F. Goldsmith.
+In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)**, Caltech (California Institute of Technology) in Pasadena, California, where I’ll work with Paul F. Goldsmith.
 
 In 2025, I completed my PhD thesis "The Genesis of Stars: From From Giant Molecular Clouds to
 Star-Forming Cores" in the research group of Prof. Dr. Jürgen Stutzki and Prof. Dr. Dominik Riechers at the University of Cologne.  
