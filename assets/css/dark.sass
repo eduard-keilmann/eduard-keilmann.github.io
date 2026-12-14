@@ -11,6 +11,8 @@ body
   color: $light
 
 {% if site.show_frame %}
+$frame-outline: lighten($dark, 8%)
+
 html
   background: darken($dark, 4%)
 
@@ -19,7 +21,11 @@ body > header, body > footer
   color: $light
 
 body, body > header, body > footer
-  box-shadow: 0 0 0 1px lighten($dark, 8%)
+  box-shadow: 0 0 0 1px $frame-outline
+
+@media (max-width: 60em)
+  body > header
+    box-shadow: inset 0 1px 0 $frame-outline, 0 0 0 1px $frame-outline
 {% endif %}
 
 {% if site.dark_heading_backdrop == true %}
