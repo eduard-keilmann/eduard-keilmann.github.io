@@ -18,10 +18,6 @@ layout: page
 </footer>
 -->
 
-## How do stars form, and how do they reshape the clouds they’re born in?
-
-<div style="display: flow-root;" markdown="1">
-
 <img
   src="/assets/IMG_3651_.jpg"
   alt="Dr. Eduard Keilmann"
@@ -29,17 +25,19 @@ layout: page
     float: left;
     margin: 0.5em 1em 0.5em 0.5em;
     width: 150px;
-    max-width: 40%;
     height: 175px;
     object-fit: cover;
     object-position: 50% 10%;
     border-radius: 3px;
   "
-/> I’m Eduard Keilmann, an astrophysicist exploring these questions in the Milky Way and nearby galaxies. I’m currently a postdoctoral researcher in Dominik Riechers’ group at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
+/>
 
-In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)**.
+## How do stars form, and how do they reshape the clouds they’re born in?
+{: style="margin-top: 0;"}
 
-</div>
+I’m Eduard Keilmann, an astrophysicist exploring these questions in the Milky Way and nearby galaxies. I’m currently a postdoctoral researcher in Dominik Riechers’ group at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
+
+In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)**, where I’ll work with Paul F. Goldsmith.
 
 In 2025, I completed my PhD thesis "The Genesis of Stars: From From Giant Molecular Clouds to
 Star-Forming Cores" in the research group of Prof. Dr. Jürgen Stutzki and Prof. Dr. Dominik Riechers at the University of Cologne.  
