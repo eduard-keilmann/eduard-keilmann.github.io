@@ -30,9 +30,15 @@
   }
 
   applyTheme();
-  systemTheme.addEventListener("change", applyTheme);
+  if (typeof systemTheme.addEventListener === "function") {
+    systemTheme.addEventListener("change", applyTheme);
+  } else if (typeof systemTheme.addListener === "function") {
+    systemTheme.addListener(applyTheme);
+  }
 
-  document.addEventListener("DOMContentLoaded", () => {
+  // The head script runs while the page is still being parsed. Initialize
+  // the buttons once the markup is ready, before deferred scripts finish.
+  document.addEventListener("readystatechange", () => {
     buttons = document.querySelectorAll(".theme-toggle");
     applyTheme();
 
@@ -51,5 +57,5 @@
       });
       button.hidden = false;
     }
-  });
+  }, { once: true });
 })();
