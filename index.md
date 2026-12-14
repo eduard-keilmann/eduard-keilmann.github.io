@@ -32,7 +32,7 @@ layout: page
   "
 />
 
-## How do stars form, and how do they reshape the clouds they’re born in?
+### How do stars form, and how do they reshape the clouds they’re born in?
 {: style="margin-top: 0;"}
 
 I’m Eduard Keilmann, an astrophysicist exploring these questions in the Milky Way and nearby galaxies. I’m currently a postdoctoral researcher in Dominik Riechers’ group at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
