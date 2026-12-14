@@ -8,6 +8,47 @@ a:hover,
   color: rgb(191,14,52) !important;    /* a lighter hover red */
 }
 
+html {
+  color-scheme: light;
+  --red-text-background: #b3b3b3;
+}
+
+.site-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.375rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+.theme-toggle:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+}
+
+.theme-toggle:hover {
+  border-color: currentColor;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.theme-toggle img {
+  margin: 0;
+}
+
 /* add my own picture to main page */
 .home-sidebar-profile {
   margin-bottom: 1.5rem;
@@ -48,44 +89,6 @@ a:hover,
     white-space: nowrap;
   }
 }
-
-@media (prefers-color-scheme: dark) {
-  body {
-    --red-text-background: #b3b3b3;
-  }
-
-  body > header {
-    gap: 0.5rem 1rem;
-  }
-
-  body > header > nav {
-    background-color: var(--red-text-background);
-    border-radius: 0.25rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.375rem 1rem;
-    box-sizing: border-box;
-    max-width: 100%;
-    margin: 0;
-    padding: 0.35rem 0.7rem;
-  }
-
-  body > header > nav > a {
-    margin: 0;
-    white-space: nowrap;
-  }
-
-  .dark-heading-backdrop body > header > .title,
-  .dark-heading-backdrop article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty) {
-    background-color: var(--red-text-background);
-    border-radius: 0.25rem;
-    padding: 0.1em 0.3em;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-  }
-}
-
-
 
 /* in assets/css/custom.css */
 .crop-me {
