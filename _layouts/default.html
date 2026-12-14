@@ -32,10 +32,8 @@
 
 <header>
   <a href="{{ "/" | relative_url }}" class="title">{{ site.title | escape }}</a>
-  <div class="site-controls">
-    {% include theme-toggle.html %}
-    {% include menu.html menu=pages %}
-  </div>
+  {% include theme-toggle.html %}
+  {% include menu.html menu=pages %}
   {% seo %}
 </header>
 

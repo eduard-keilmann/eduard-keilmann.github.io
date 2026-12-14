@@ -23,7 +23,7 @@ body, body > header, body > footer
 {% endif %}
 
 {% if site.dark_heading_backdrop == true %}
-.dark-heading-backdrop :is(.site-controls > nav, body > header > .title, article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty))
+.dark-heading-backdrop :is(body > header > nav, body > header > .title, article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty))
   background-color: var(--red-text-background)
   border-radius: 0.25rem
 {% endif %}
