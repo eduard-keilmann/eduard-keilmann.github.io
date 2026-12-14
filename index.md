@@ -39,8 +39,7 @@ I’m Eduard Keilmann, an astrophysicist exploring these questions in the Milky 
 
 In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)** / Caltech (California Institute of Technology) in Pasadena, California, where I’ll work with Paul F. Goldsmith.
 
-In 2025, I completed my PhD thesis "The Genesis of Stars: From From Giant Molecular Clouds to
-Star-Forming Cores" in the research group of Prof. Dr. Jürgen Stutzki and Prof. Dr. Dominik Riechers at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
+In 2025, I completed my PhD thesis "The Genesis of Stars: From Giant Molecular Clouds to Star-Forming Cores" in the research group of Prof. Dr. Jürgen Stutzki and Prof. Dr. Dominik Riechers at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
 In this thesis and the following Postdoc research, I focus on studying molecular cloud- and star-formation on different spatial scales and with various observational tracers, ranging from dust to atomic and molecular lines.
 In general, my research interests range from the dynamics of the interstellar medium (ISM) and stellar feedback to giant molecular cloud (GMC) properties conducive for star formation in our Galaxy as well as external galaxies such as M33 or M51.
 
@@ -50,7 +49,7 @@ I am also a member of NASA's Astrophysics Stratospheric Telescope for High Spect
 Finally, I am a member of the University of Cologne [Collaborative Research Center (CRC1601)](https://sfb1601.astro.uni-koeln.de/), Project B2, which studies massive-star feedback and its gaseous environments using velocity-resolved atomic and molecular spectroscopy.
 
 ![Lagoon Nebula](lagoon.webp)
-Lagoon nebula (M8) as measured by the Hubble Space Telescope. For me, the most beautiful image of the sky.  
+Lagoon Nebula (M8) as measured by the Hubble Space Telescope. For me, the most beautiful image of the sky.  
 Image Credit: [NASA](https://science.nasa.gov/asset/hubble/lagoon-nebula-visible-light-view/), ESA, and STScI  <br>
 
 A selection of my research interests is presented at the <a href="{{ "https://eduard-keilmann.github.io/research/" | absolute_url }}">research</a> page. My publications as first author and co-author are listed <!--[here](publications.md)--> <a href="{{ "https://eduard-keilmann.github.io/publications/" | absolute_url }}">here</a>, while my resume/CV can be found [here](assets/CV_Lebenslauf_Eduard_Keilmann_research_Englisch.pdf). 

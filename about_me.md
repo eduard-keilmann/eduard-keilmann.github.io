@@ -278,7 +278,7 @@ I am married and have two wonderful kids.
 />
 <img
   src="/assets/IMG_5850.jpg"
-  alt="Grand Canyon Antilope"
+  alt="Antelope Canyon"
   style="
     float: left;
     margin: 3px 3px 3px 3px;       /* top 0, right 1em, bottom 1em, left 0 */
@@ -322,7 +322,7 @@ I am married and have two wonderful kids.
 />
 <img
   src="/assets/IMG_9816.JPG"
-  alt="me at the board during my masters thesis"
+  alt="me at the board during my master's thesis"
   style="
     float: left;
     margin: 1px 1px 1px 1px;       /* top 0, right 1em, bottom 1em, left 0 */
