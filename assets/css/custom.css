@@ -49,6 +49,41 @@ a:hover,
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  body > header {
+    gap: 0.5rem 1rem;
+  }
+
+  body > header > nav,
+  body > header > .title,
+  article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty) {
+    background-color: #eee9eb;
+    border-radius: 0.25rem;
+  }
+
+  body > header > nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1rem;
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.35rem 0.7rem;
+  }
+
+  body > header > nav > a {
+    margin: 0;
+    white-space: nowrap;
+  }
+
+  body > header > .title,
+  article :is(h1, h2, h3, h4, h5, h6) a[href]:not(:empty) {
+    padding: 0.1em 0.3em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
+
 
 
 /* in assets/css/custom.css */
