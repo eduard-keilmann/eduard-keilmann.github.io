@@ -11,6 +11,7 @@ date_format: "%B %d, %Y"
 
 show_excerpts: true        # show article excerpts on the home page
 show_frame: true           # adds a gray frame to the site
+dark_heading_backdrop: true # light background behind the site title and linked headings in dark mode
 show_sidebar: false        # show a sidebar instead of the usual header
 minimal: false             # use a dark header
 mathjax: true
