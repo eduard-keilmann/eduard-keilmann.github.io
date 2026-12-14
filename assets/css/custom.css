@@ -51,7 +51,7 @@ a:hover,
 
 @media (prefers-color-scheme: dark) {
   body {
-    --red-text-background: #bebebe;
+    --red-text-background: #b3b3b3;
   }
 
   body > header {
