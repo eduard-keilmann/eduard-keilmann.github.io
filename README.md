@@ -13,8 +13,8 @@ Just fork this [repository](https://github.com/niklasbuschmann/contrast) and adj
 
  - supports dark mode on macOS Mojave
  - optional sidebar
- - MathJax support
- - no external resources
+ - KaTeX math rendering
+ - local fonts and stylesheets
  - included archive page
  - supports pagination
  - feed generation
@@ -83,7 +83,7 @@ plugins:
 
 ```
 
-## MathJax
+## KaTeX
 
 Contrast comes preinstalled with a lightweight alternative to MathJax called [KaTeX](https://katex.org/). To display equations in a post simply set `mathjax: true` in the article's front matter.
 
