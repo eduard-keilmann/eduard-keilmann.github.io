@@ -42,7 +42,7 @@ In spring 2027, I’ll be joining **NASA’s Jet Propulsion Laboratory (JPL)** /
 In 2025, I completed my PhD thesis "The Genesis of Stars: From From Giant Molecular Clouds to
 Star-Forming Cores" in the research group of Prof. Dr. Jürgen Stutzki and Prof. Dr. Dominik Riechers at the University of Cologne’s [I. Physikalisches Institut](https://astro.uni-koeln.de).
 In this thesis and the following Postdoc research, I focus on studying molecular cloud- and star-formation on different spatial scales and with various observational tracers, ranging from dust to atomic and molecular lines.
-In general, my research interests range from the dynamics of the interstellar medium (ISM) and stellar feedback to giant molecular cloud (GMC) properties conducive for star formation in our Galaxy as well as external galaxies such as M33.
+In general, my research interests range from the dynamics of the interstellar medium (ISM) and stellar feedback to giant molecular cloud (GMC) properties conducive for star formation in our Galaxy as well as external galaxies such as M33 or M51.
 
 
 I am a member of the [FEEDBACK](https://astro.uni-koeln.de/riechers/research/feedback) [consortium](https://feedback.astro.umd.edu/index.html), a NASA SOFIA (Stratospheric Observatory for Infrared Astronomy, modified aircraft with a 2.7 meter telescope) project that has used the upGREAT heterodyne receiver to map the [CII] 158 micrometer line in Galactic molecular clouds. It studies the interaction of massive stars with their environment (stellar feedback) in a sample of 11 sources with stellar properties ranging from single OB stars to small groups of O stars to rich young star clusters and mini starbursts.\\
