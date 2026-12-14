@@ -31,11 +31,11 @@
 {% endif %}
 
 <header>
-  <div class="site-heading">
-    <a href="{{ "/" | relative_url }}" class="title">{{ site.title | escape }}</a>
+  <a href="{{ "/" | relative_url }}" class="title">{{ site.title | escape }}</a>
+  <div class="site-controls">
+    {% include menu.html menu=pages %}
     {% include theme-toggle.html %}
   </div>
-  {% include menu.html menu=pages %}
   {% seo %}
 </header>
 

@@ -13,10 +13,25 @@ html {
   --red-text-background: #b3b3b3;
 }
 
-.site-heading {
+.site-controls {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  max-width: 100%;
+  margin-inline-start: auto;
+}
+
+.site-controls > nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  min-width: 0;
+  margin: 0.5em 0;
+}
+
+.site-controls > nav > a {
+  margin: 0;
+  white-space: nowrap;
 }
 
 .theme-toggle {
@@ -74,20 +89,6 @@ html {
   background-position: center -10px;   /* adjust to show your “cut‑out” */
   opacity: 0.2;                   /* adjust opacity */
   z-index: -1;                    /* behind the menu text */
-}
-
-@media (max-width: 40rem) {
-  body > header > nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-    margin: 0.5em 0;
-  }
-
-  body > header > nav > a {
-    margin: 0;
-    white-space: nowrap;
-  }
 }
 
 /* in assets/css/custom.css */
