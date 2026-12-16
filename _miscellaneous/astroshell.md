@@ -1,7 +1,7 @@
 ---
 title: "Astroshell"
 layout: miscellaneous-post
-order: 45
+order: 35
 description: "A Python library for astrophysical data analysis, with tools for (automatic) spectral-line detection, data cubes, column-density mapping, and radiative-transfer modelling."
 ---
 

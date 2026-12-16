@@ -1,7 +1,7 @@
 ---
 title: "Two little browser games"
 layout: miscellaneous-post
-order: 30
+order: 44
 description: "Play Snake and read a short note about Maze Muncher."
 ---
 
@@ -16,3 +16,5 @@ Eat to grow, wrap around the edges of the screen, and try to avoid running into 
 ## Maze Muncher
 
 Maze Muncher is a browser game I made about collecting pellets while being chased through a maze.
+
+Link will follow...
