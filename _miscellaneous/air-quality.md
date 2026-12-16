@@ -12,7 +12,7 @@ And I still like looking at how atmospheric conditions change from place to plac
 [Source code on GitHub](https://github.com/eduard-keilmann/AirQualityWeb)
 {% endcomment %}
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena-2026-12-17.png" alt="AirQualityWeb dashboard showing air-quality readings for Pasadena, California, including NO₂ and NO" caption="Pasadena, California, captured on 17 December 2026. Data from OpenAQ." placeholder="Dashboard screenshot for Pasadena, California" %}
+{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena-2026-12-17.png" alt="AirQualityWeb dashboard showing air-quality readings for Pasadena, California, including NO₂ and NO" caption="Pasadena, California, captured on 17 December 2026. Data from OpenAQ and Sensor.Community." placeholder="Dashboard screenshot for Pasadena, California" %}
 
 {% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-mainz.webp" alt="AirQualityWeb dashboard displaying illustrative air-quality readings for Mainz, Germany" caption="Mainz, Germany, shown with illustrative data." placeholder="Dashboard example for Mainz, Germany" %}
 
