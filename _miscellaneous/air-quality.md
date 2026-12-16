@@ -8,7 +8,7 @@ description: "A dashboard for exploring local air quality, nearby sensors, and h
 During my physics studies in Mainz, I took meteorology and computer science / informatics as minors. In addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor. 
 And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena.webp" alt="AirQualityWeb dashboard displaying illustrative air-quality readings for Pasadena, California" caption="Pasadena, California, shown with illustrative data." placeholder="Dashboard example for Pasadena, California" %}
+{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena-2026-12-17.png" alt="AirQualityWeb dashboard showing air-quality readings for Pasadena, California, including NO₂ and NO" caption="Pasadena, California, captured on 17 December 2026. Data from OpenAQ." placeholder="Dashboard screenshot for Pasadena, California" %}
 
 {% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-mainz.webp" alt="AirQualityWeb dashboard displaying illustrative air-quality readings for Mainz, Germany" caption="Mainz, Germany, shown with illustrative data." placeholder="Dashboard example for Mainz, Germany" %}
 
