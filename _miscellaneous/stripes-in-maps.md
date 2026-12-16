@@ -9,16 +9,18 @@ An astronomical map can contain patterns introduced by the way it was observed o
 
 The example below uses a simulated cloud. I added vertical offsets to a few groups of columns. All intensity panels use the same scale within each comparison.
 
+The example uses a simple column-median rule developed independently of my Astro PCA tool. On this simulated map, the attempted correction removes part of the cloud and increases the overall error.
+
 {% include miscellaneous-image.html src="/assets/miscellaneous/stripe-observation.png" alt="Simulated emission map with several bright and dark vertical stripes crossing an extended cloud" %}
 
 <details class="miscellaneous-demo">
-  <summary>Reveal the added stripes and the corrected map</summary>
+  <summary>Reveal the added stripes and the attempted correction</summary>
   {% include miscellaneous-image.html src="/assets/miscellaneous/stripe-comparison.png" alt="The known injected stripe locations, the true simulated cloud, and the result of subtracting a column-by-column baseline" %}
   <p>Take the median of each column and subtract the median across those values. Flag columns where the result differs from zero by more than 0.20 intensity units. The two masks show which columns got an injected offset and which ones triggered that rule.</p>
 </details>
 
 <details class="miscellaneous-demo">
-  <summary>Check what happened to the cloud</summary>
+  <summary>See why the correction failed</summary>
   {% include miscellaneous-image.html src="/assets/miscellaneous/stripe-residual.png" alt="Corrected map minus the true cloud, showing a residual band at the cloud’s position" %}
   <p>The correction subtracts the estimated offsets from the flagged columns. In this example it catches 8 of the 12 injected columns and flags 46 other columns. It mistakes part of the cloud for a stripe. The mean absolute error across the map rises from 0.035 to 0.148 intensity units. With real observations I don’t know the true cloud in advance, so preserving the signal is a separate check.</p>
 </details>
