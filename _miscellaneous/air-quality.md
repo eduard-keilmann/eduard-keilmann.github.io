@@ -1,0 +1,19 @@
+---
+title: "What’s in the air around us?"
+layout: miscellaneous-post
+order: 20
+description: "A dashboard for exploring local air quality, nearby sensors, and how the readings change over time."
+---
+
+During my physics studies in Mainz, I took meteorology and computer science / informatics as minors. In addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor. 
+And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
+
+{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena.webp" alt="AirQualityWeb dashboard displaying illustrative air-quality readings for Pasadena, California" caption="Pasadena, California, shown with illustrative data." placeholder="Dashboard example for Pasadena, California" %}
+
+{% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-mainz.webp" alt="AirQualityWeb dashboard displaying illustrative air-quality readings for Mainz, Germany" caption="Mainz, Germany, shown with illustrative data." placeholder="Dashboard example for Mainz, Germany" %}
+
+## Where does the reading come from?
+
+A map gives the number some context. I can see where a sensor is, how far it is from the selected location, and which readings are available. The particulate-matter history shows when a concentration changed and where there are gaps in the record.
+
+The dashboard draws on Sensor.Community for particulate-matter readings and uses Open-Meteo for weather context. A concentration in micrograms per cubic metre describes the amount of a pollutant in the air. An air-quality index converts that concentration to a scale whose categories depend on the standard used.
