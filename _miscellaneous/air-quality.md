@@ -8,9 +8,7 @@ description: "A dashboard for exploring local air quality, nearby sensors, and h
 During my physics studies in Mainz, I took meteorology and computer science / informatics as minors. In addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor. 
 And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
 
-{% comment %}
-[Source code on GitHub](https://github.com/eduard-keilmann/AirQualityWeb)
-{% endcomment %}
+[AirQualityWeb on GitHub](https://github.com/eduard-keilmann/AirQualityWeb) (currently private)
 
 {% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena-2026-12-17.png" alt="AirQualityWeb dashboard showing air-quality readings for Pasadena, California, including NO₂ and NO" caption="Pasadena, California, captured on 17 December 2026. Data from OpenAQ and Sensor.Community." placeholder="Dashboard screenshot for Pasadena, California" %}
 
