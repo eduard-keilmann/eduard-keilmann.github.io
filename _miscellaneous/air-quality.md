@@ -5,7 +5,7 @@ order: 20
 description: "A dashboard for exploring local air quality, nearby sensors, and how the readings change over time."
 ---
 
-During my physics studies in Mainz, I took meteorology and computer science / informatics as minors. In addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor. 
+During my physics studies in Mainz, I took meteorology as a minor (as well as computer science / informatics and also, in addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor). 
 And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
 
 [AirQualityWeb on GitHub](https://github.com/eduard-keilmann/AirQualityWeb) (currently private)
