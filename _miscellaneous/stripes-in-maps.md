@@ -24,3 +24,7 @@ The example uses a simple column-median rule developed independently of my Astro
   {% include miscellaneous-image.html src="/assets/miscellaneous/stripe-residual.png" alt="Corrected map minus the true cloud, showing a residual band at the cloud’s position" %}
   <p>The correction subtracts the estimated offsets from the flagged columns. In this example it catches 8 of the 12 injected columns and flags 46 other columns. It mistakes part of the cloud for a stripe. The mean absolute error across the map rises from 0.035 to 0.148 intensity units. With real observations I don’t know the true cloud in advance, so preserving the signal is a separate check.</p>
 </details>
+
+## Astro PCA Data Reduction
+
+I built **Astro PCA Data Reduction** to clean three-dimensional astronomical spectral cubes. It uses principal component analysis (PCA) to model and subtract unwanted baseline structure, with masks to protect the emission I want to keep. In one workflow I can go from a raw FITS cube to a cleaned cube and an integrated-intensity map, with diagnostics to check how the correction affected the signal. Tests with simulated cubes check that the baseline gets flatter, the protected line flux stays close to the known input, and the recovered map gets closer to the reference.
