@@ -2,6 +2,7 @@
 title: "Why blur a sharper image?"
 layout: miscellaneous-post
 order: 50
+published: false
 description: "A short visual example of why astronomical maps need a common resolution when comparing them pixel by pixel."
 ---
 
