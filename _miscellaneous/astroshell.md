@@ -2,12 +2,15 @@
 title: "Astroshell"
 layout: miscellaneous-post
 order: 45
-description: "A Python library for astrophysical data analysis, including FITS processing, spectral smoothing, structure identification, and dust-emission modelling."
+description: "A Python library for astrophysical data analysis, with tools for (automatic) spectral-line detection, data cubes, column-density mapping, and radiative-transfer modelling."
 ---
 
-I built **Astroshell** as a Python library for several stages of astrophysical data analysis. Among other things, it can process FITS maps and spectral cubes, smooth spectra along the spectral axis, convert coordinates and physical units, compute statistics, identify structures with dendrograms, and model emission.
+I built **Astroshell** as a Python library for several stages of astrophysical data analysis. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modelling how it emits and absorbs radiation.
 
-The tools address different questions. Dendrogram routines help identify structures in an emission map and estimate their masses. Blackbody and greybody models describe how thermal emission changes with frequency or wavelength. Spatial routines help put observations from different telescopes on a common footing.
+- **Spectra and data cubes.** Smooth spectra along the spectral axis, detect signals automatically, and make channel maps or position–velocity (PV) cuts. A channel map shows where emission appears in a selected velocity interval. A PV cut shows how the velocity structure changes along a path across the sky.
+- **Dust and gas maps.** Apply the spatial-decomposition method from my M33 study, which combines column-density maps at different resolutions using convolutions to recover finer structure. [M33 paper, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4)
+- **Spectral-line modelling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
+- **Additional analysis tools.** Convert coordinates and physical units, compute statistics, identify structures and estimate their masses with dendrograms, and model thermal emission with blackbodies and grey bodies.
 
 ## An example of matching two observations
 
