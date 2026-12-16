@@ -6,6 +6,10 @@ lang: "en"
 excerpt_separator: "\n\n\n"
 date_format: "%B %d, %Y"
 
+collections:
+  miscellaneous:
+    output: true
+    permalink: /miscellaneous/:name/
 
 # Layout
 
