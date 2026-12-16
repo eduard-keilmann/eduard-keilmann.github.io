@@ -28,3 +28,5 @@ The example uses a simple column-median rule developed independently of my Astro
 ## Astro PCA Data Reduction
 
 I built **Astro PCA Data Reduction** to clean three-dimensional astronomical spectral cubes. It uses principal component analysis (PCA) to model and subtract unwanted baseline structure, with masks to protect the emission I want to keep. In one workflow I can go from a raw FITS cube to a cleaned cube and an integrated-intensity map, with diagnostics to check how the correction affected the signal. Tests with simulated cubes check that the baseline gets flatter, the protected line flux stays close to the known input, and the recovered map gets very close to the reference.
+
+[Astro PCA Data Reduction on GitHub](https://github.com/eduard-keilmann/Astro_PCA_DataReduction) (currently private)
