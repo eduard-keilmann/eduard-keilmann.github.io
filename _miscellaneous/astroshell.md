@@ -10,7 +10,8 @@ I built **Astroshell** as a Python library for several stages of astrophysical d
 - **Spectra and data cubes.** Smooth spectra along the spectral axis, detect signals automatically, and make channel maps or position–velocity (PV) cuts. A channel map shows where emission appears in a selected velocity interval. A PV cut shows how the velocity structure changes along a path across the sky.
 - **Dust and gas maps.** Apply the spatial-decomposition method from my M33 study, which combines column-density maps at different resolutions using convolutions to recover finer structure. [M33 paper, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4)
 - **Spectral-line modelling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
-- **Additional analysis tools.** Convert coordinates and physical units, compute statistics, identify structures and estimate their masses with dendrograms, and model thermal emission with blackbodies and grey bodies.
+- **Physical modelling.** Work with surrogate models, perform energy calculations, and model thermal emission with blackbody and greybody models.
+- **Additional analysis tools.** Convert coordinates and physical units, compute statistics, and use dendrograms to identify structures and estimate their masses.
 
 ## An example of matching two observations
 
