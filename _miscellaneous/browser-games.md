@@ -13,7 +13,7 @@ Eat to grow, wrap around the edges of the screen, and try to avoid running into 
 
 **[Play Snake](https://eduard-keilmann.github.io/Snake/Snake_browser_game.html)** · **[Source code on GitHub](https://github.com/eduard-keilmann/Snake)**
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" alt="Snake in the browser with the snake and food visible on the game board" placeholder="Snake gameplay screenshot to come" %}
+{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" max_width="min(60%, 14rem)" alt="Snake in the browser with the snake and food visible on the game board" placeholder="Snake gameplay screenshot to come" %}
 
 ## Maze Muncher
 

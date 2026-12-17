@@ -208,10 +208,6 @@ body > header > nav > a {
   margin: 0;
 }
 
-.miscellaneous-figure img[src$="/schnaecke.webp"] {
-  width: min(60%, 16rem);
-}
-
 .miscellaneous-figure figcaption {
   margin-top: 0.5rem;
 }
