@@ -15,7 +15,7 @@ Eat to grow, wrap around the edges of the screen, and try to avoid running into 
 
 **[Play Snake]({{ snake_game }})** · **[Source code on GitHub](https://github.com/eduard-keilmann/Snake)**
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" link=snake_game max_width="min(65%, 16rem)" alt="Play Snake in your browser" placeholder="Snake gameplay screenshot to come" %}
+{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" link=snake_game max_width="min(70%, 18rem)" alt="Play Snake in your browser" placeholder="Snake gameplay screenshot to come" %}
 
 ## Maze Muncher
 
