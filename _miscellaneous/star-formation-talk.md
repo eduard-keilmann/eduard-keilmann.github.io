@@ -11,10 +11,10 @@ I gave the talk *Kosmische Wiegenknappheit* in German at the Physikalischer Vere
 
 Around 200 people attended in the lecture hall, and the talk was streamed live on YouTube.
 
-{% assign talk_video = "https://www.youtube.com/watch?v=lgepIpD3-PE&t=953s" %}
+{% assign talk_video = "https://www.youtube.com/watch?v=lgepIpD3-PE&t=954s" %}
 
-[Watch on YouTube from 15:53]({{ talk_video }})
+[Watch on YouTube from 15:54]({{ talk_video }})
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/star-formation-talk.webp" link=talk_video alt="Title image for Kosmische Wiegenknappheit. Watch the talk on YouTube from 15:53." caption="Video cover from the Physikalischer Verein." %}
+{% include miscellaneous-image.html src="/assets/miscellaneous/star-formation-talk.webp" link=talk_video alt="Title image for Kosmische Wiegenknappheit. Watch the talk on YouTube from 15:54." caption="Video cover from the Physikalischer Verein." %}
 
 [Physikalischer Verein event page](https://www.physikalischer-verein.de/veranstaltung/kosmische-wiegenknappheit-warum-sternengeburten-rar-sind-und-was-uns-ihr-geburtsort-verraet.html) · [SFB 1601 announcement](https://sfb1601.astro.uni-koeln.de/eduard-keilmann-kosmische-wiegenknappheit-warum-sternengeburten-rar-sind-und-was-uns-ihr-geburtsort-verrat-5-9-25/)

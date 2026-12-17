@@ -16,4 +16,4 @@ My PhD dissertation is hosted at the [University of Cologne](https://kups.ub.uni
 
 On 5 September 2025, I gave my first public outreach talk, *Kosmische Wiegenknappheit*, to a larger audience (around 200 people in the lecture hall) at the Physikalischer Verein in Frankfurt. The talk was in German and explored why stars form more slowly than we might expect. It was also streamed live on YouTube.
 
-[Watch on YouTube from 15:53](https://www.youtube.com/watch?v=lgepIpD3-PE&t=953s) · [More about the talk]({{ '/miscellaneous/star-formation-talk/' | relative_url }})
+[Watch on YouTube from 15:54](https://www.youtube.com/watch?v=lgepIpD3-PE&t=954s) · [More about the talk]({{ '/miscellaneous/star-formation-talk/' | relative_url }})
