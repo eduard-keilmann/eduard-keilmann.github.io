@@ -11,9 +11,11 @@ I built each game as a single HTML file. Open it in your browser and play. The g
 
 Eat to grow, wrap around the edges of the screen, and try to avoid running into yourself. On a keyboard, steer with the arrow keys.
 
-**[Play Snake](https://eduard-keilmann.github.io/Snake/Snake_browser_game.html)** · **[Source code on GitHub](https://github.com/eduard-keilmann/Snake)**
+{% assign snake_game = "https://eduard-keilmann.github.io/Snake/Snake_browser_game.html" %}
 
-{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" max_width="min(60%, 14rem)" alt="Snake in the browser with the snake and food visible on the game board" placeholder="Snake gameplay screenshot to come" %}
+**[Play Snake]({{ snake_game }})** · **[Source code on GitHub](https://github.com/eduard-keilmann/Snake)**
+
+{% include miscellaneous-image.html src="/assets/miscellaneous/schnaecke.webp" link=snake_game max_width="min(60%, 14rem)" alt="Play Snake in your browser" placeholder="Snake gameplay screenshot to come" %}
 
 ## Maze Muncher
 
