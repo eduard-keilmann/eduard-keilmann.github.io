@@ -8,6 +8,8 @@ description: "A dashboard for exploring local air quality, nearby sensors, and h
 During my physics studies in Mainz, I took meteorology as a minor (as well as computer science / informatics and also, in addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor). 
 And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
 
+I built AirQualityWeb as a full-stack project, with a React dashboard and a Python backend using FastAPI. The backend keeps the air-quality calculations separate from the integrations that fetch data. I added caching and request limits to manage provider quotas, and automated tests cover how the app retries temporarily unavailable requests and enforces those limits.
+
 [AirQualityWeb on GitHub](https://github.com/eduard-keilmann/AirQualityWeb) (currently private)
 
 {% include miscellaneous-image.html src="/assets/miscellaneous/airqualityweb-pasadena-2026-12-17.png" alt="AirQualityWeb dashboard showing air-quality readings for Pasadena, California, including NO₂ and NO" caption="Pasadena, California, captured on 17 December 2026. Data from OpenAQ." placeholder="Dashboard screenshot for Pasadena, California" %}
