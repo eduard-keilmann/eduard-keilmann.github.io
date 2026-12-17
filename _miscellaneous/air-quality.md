@@ -8,7 +8,7 @@ description: "A dashboard for exploring local air quality, nearby sensors, and h
 During my physics studies in Mainz, I took meteorology as a minor (as well as computer science / informatics and also, in addition to the mathematics that was part of my physics degree, I also studied mathematics as a separate minor). 
 And I still like looking at how atmospheric conditions change from place to place. I built AirQualityWeb to look up a location, see the sensors nearby, and explore recent air-quality readings.
 
-I built AirQualityWeb as a full-stack project, with a React dashboard and a Python backend using FastAPI. The backend keeps the air-quality calculations separate from the integrations that fetch data. I added caching and request limits to manage provider quotas, and automated tests cover how the app retries temporarily unavailable requests and enforces those limits.
+I built AirQualityWeb as a full-stack project, with a React dashboard and a Python backend using FastAPI. The backend uses a ports-and-adapters architecture. The core air-quality calculations depend on shared interfaces, and each data provider has its own adapter. I added caching and request limits to manage provider quotas, and automated tests cover how the app retries temporarily unavailable requests and enforces those limits.
 
 [AirQualityWeb on GitHub](https://github.com/eduard-keilmann/AirQualityWeb) (currently private)
 
@@ -20,4 +20,6 @@ I built AirQualityWeb as a full-stack project, with a React dashboard and a Pyth
 
 A map gives the number some context. I can see where a sensor is, how far it is from the selected location, and which readings are available. The particulate-matter history shows when a concentration changed and where there are gaps in the record.
 
-The dashboard draws on Sensor.Community for particulate-matter readings and uses Open-Meteo for weather context. A concentration in micrograms per cubic metre describes the amount of a pollutant in the air. An air-quality index converts that concentration to a scale whose categories depend on the standard used.
+The dashboard combines air-quality readings from providers including Sensor.Community, OpenAQ, and Germany’s Environment Agency (UBA), with weather data from Open-Meteo.
+
+The backend normalizes pollutant concentrations to micrograms per cubic metre (µg/m³). For the air-quality index (AQI), it then converts each concentration to the unit required by the pollutant’s thresholds under the selected standard. For example, the US EPA uses parts per billion (ppb) for nitrogen dioxide and parts per million (ppm) for ozone. The highest available pollutant sub-index determines the overall AQI.
