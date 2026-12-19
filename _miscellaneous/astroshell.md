@@ -15,7 +15,7 @@ I built **Astroshell** as a Python library for several stages of astrophysical d
 
 ## An example of matching two observations
 
-Suppose I have one map with a 15-arcsecond beam and another with a 30-arcsecond beam. Smoothing the sharper map to 30 arcseconds before reprojecting it can leave the final map with an even broader beam, because resampling onto a new sky grid can add blur. When I combine both steps in Astroshell, I can have it account for that extra blur when choosing the smoothing kernel, so the final effective beam matches the 30-arcsecond target on the comparison grid. I can also run smoothing and reprojection separately.
+Suppose I have one map with a 15-arcsecond beam and another with a 30-arcsecond beam. Smoothing the sharper map to 30 arcseconds before reprojecting it can leave the final map with an even broader beam, because resampling onto a new sky grid can add blur (in common workflows that [smooth first and reproject second](https://learn.astropy.org/tutorials/SpectralCubeReprojectExample.html), the smoothing kernel is often chosen without accounting for this). When I combine both steps in Astroshell, I can have it account for that extra blur when choosing the smoothing kernel, so the final effective beam matches the 30-arcsecond target on the comparison grid. I can also run smoothing and reprojection separately.
 
 The spatial routines account for missing pixels, and beam matching can optionally rescale intensities in Jy per beam when the beam area changes. The current routines support maps and cubes on regular FITS grids with square spatial pixels and circular beams.
 
