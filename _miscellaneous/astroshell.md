@@ -23,6 +23,6 @@ The spatial routines are the most extensively tested part of the package.
 
 ## Mapping dust with PPMAP
 
-Astroshell includes an implementation of **PPMAP** (point process mapping). The method uses dust continuum images taken at several wavelengths to estimate how column density is distributed across the sky and among dust temperatures. It accounts for the different angular responses of the input images. [Original paper by Marsh, Whitworth, and Lomax (2015)](https://doi.org/10.1093/mnras/stv2248)
+Astroshell includes an implementation of **PPMAP** (point process mapping) written entirely in Python. The method uses dust continuum images taken at several wavelengths to estimate how column density is distributed across the sky and among dust temperatures. It accounts for the different angular responses of the input images. My implementation also uses synthetic sources with known parameters to check how well the reconstruction recovers them. [Original paper by Marsh, Whitworth, and Lomax (2015)](https://doi.org/10.1093/mnras/stv2248)
 
 [Astroshell on GitHub](https://github.com/eduard-keilmann/astroshell) (currently private)
