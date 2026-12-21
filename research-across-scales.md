@@ -33,21 +33,21 @@ The maps share an angular resolution of 18.2″, or about 75 pc at M33’s dista
 
 <div class="research-figure-grid research-figure-grid--pair">
   <figure>
-    <div class="research-scale-image">
-      <img src="{{ '/assets/research-scales/cygnus-x-herschel.webp' | relative_url }}" width="1200" height="1000" alt="Bright dust filaments in a far-infrared view of the Cygnus X star-forming complex" loading="lazy" decoding="async">
-      <span class="research-scale-bar" style="--scale-length: 30.28%">≈ 20 pc</span>
-    </div>
+    <a class="research-scale-image" href="https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15253/PIA15253.jpg">
+      <img src="{{ '/assets/research-scales/cygnus-x-spitzer.webp' | relative_url }}" width="1200" height="1000" alt="Spitzer infrared view of Cygnus X showing bright dust filaments and cavities" loading="lazy" decoding="async">
+      <span class="research-scale-bar" style="--scale-length: 19.61%">≈ 20 pc</span>
+    </a>
     <figcaption>
       <strong>Cygnus X · A star-forming complex</strong>
-      <span>Herschel PACS/SPIRE · 70, 160 and 250 µm</span>
-      <span>Image credit <a href="https://www.esa.int/ESA_Multimedia/Images/2012/05/Herschel_s_swan">© ESA/PACS/SPIRE/Martin Hennemann &amp; Frédérique Motte, Laboratoire AIM Paris-Saclay, CEA/Irfu – CNRS/INSU – Univ. Paris Diderot, France</a> · Cropped</span>
+      <span>Spitzer IRAC/MIPS · 3.6, 4.5, 8 and 24 µm</span>
+      <span>Image credit <a href="https://www.spitzer.caltech.edu/image/ssc2012-02a-stars-brewing-in-cygnus-x">NASA/JPL-Caltech/Harvard-Smithsonian CfA</a> · Cropped</span>
     </figcaption>
   </figure>
   <figure>
-    <div class="research-scale-image">
+    <a class="research-scale-image" href="{{ '/assets/research-scales/s144-spitzer-8um.webp' | relative_url }}">
       <img src="{{ '/assets/research-scales/s144-spitzer-8um.webp' | relative_url }}" width="1200" height="1000" alt="Spitzer infrared image of S144 showing a bright ring around a compact central source" loading="lazy" decoding="async">
       <span class="research-scale-bar" style="--scale-length: 21.82%">1 pc</span>
-    </div>
+    </a>
     <figcaption>
       <strong>S144 in RCW 79 · A bubble around a massive star</strong>
       <span>Spitzer/IRAC · 8 µm</span>
@@ -57,10 +57,10 @@ The maps share an angular resolution of 18.2″, or about 75 pc at M33’s dista
   </figure>
 </div>
 
-The Herschel view of **Cygnus X** shows where dust is concentrated across a star-forming complex in the Milky Way. Spectral lines add information about how the gas moves. In the [Diamond Ring study]({{ '/The-Diamond-Ring-in-Cygnus-X/' | relative_url }}), we used velocity-resolved [C II] spectra to study an expanding ring within the complex.
+The Spitzer view of **Cygnus X** shows where dust is concentrated across a star-forming complex in the Milky Way. Spectral lines add information about how the gas moves. In the [Diamond Ring study]({{ '/The-Diamond-Ring-in-Cygnus-X/' | relative_url }}), we used velocity-resolved [C II] spectra to study an expanding ring within the complex.
 
 In **S144**, the 8 µm Spitzer image shows a bright infrared ring around a massive star. I compared that view with velocity-resolved [C II] observations from SOFIA. In this bubble, cooler gas absorbs some of the [C II] emission along the line of sight, making the line appear fainter. [Read more about the S144 study]({{ '/CII-deficit-in-RCW79/' | relative_url }}).
 
-The scale bars show projected distances, using 847 kpc for [M33](https://doi.org/10.1051/0004-6361/202349027), about 4,700 light-years for [Cygnus X](https://www.herschel.caltech.edu/image/nhsc2012-008a), and 3.9 kpc for [S144](https://arxiv.org/html/2504.08976v3).
+The scale bars show projected distances, using 847 kpc for [M33](https://doi.org/10.1051/0004-6361/202349027), about 4,700 light-years for [Cygnus X](https://www.astropix.org/image/spitzer/ssc2012-02a1), and 3.9 kpc for [S144](https://arxiv.org/html/2504.08976v3).
 
 [Back to the three images]({{ '/' | relative_url }}#star-formation-across-scales)
