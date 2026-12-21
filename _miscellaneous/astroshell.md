@@ -19,6 +19,8 @@ Suppose I have one map with a 15-arcsecond beam and another with a 30-arcsecond 
 
 The spatial routines account for missing pixels, and beam matching can optionally rescale intensities in Jy per beam when the beam area changes. The current routines support maps and cubes on regular FITS grids with square spatial pixels and circular beams.
 
+The same principle applies along the spectral axis. Rebinning can broaden the spectral response, so Astroshell can account for that broadening when choosing the smoothing kernel to match the requested effective resolution on the new channel grid.
+
 The spatial routines are the most extensively tested part of the package.
 
 ## Mapping dust with PPMAP
