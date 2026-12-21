@@ -50,10 +50,10 @@ My dissertation explored star formation across a wide range of scales. These thr
 
 <div class="research-figure-grid">
   <figure>
-    <div class="research-scale-image">
+    <a class="research-scale-image" href="https://www.eso.org/public/images/eso1424a/zoomable/">
       <img src="{{ '/assets/research-scales/m33-optical.webp' | relative_url }}" width="1280" height="1074" alt="M33 in visible light, with pink star-forming regions across its spiral arms" loading="lazy" decoding="async">
       <span class="research-scale-bar" style="--scale-length: 29.84%">5 kpc</span>
-    </div>
+    </a>
     <figcaption>
       <strong>M33 · A spiral galaxy</strong>
       <span>Visible light and Hα · VST/OmegaCAM</span>
@@ -61,16 +61,42 @@ My dissertation explored star formation across a wide range of scales. These thr
       <a href="{{ '/research/across-scales/' | relative_url }}">See the molecular gas maps</a>
     </figcaption>
   </figure>
-  {% include galactic-research-figures.html %}
+  <figure>
+    <a class="research-scale-image" href="https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia15/pia15253/PIA15253.jpg">
+      <img src="{{ '/assets/research-scales/cygnus-x-spitzer.webp' | relative_url }}" width="1200" height="1000" alt="Spitzer infrared view of Cygnus X showing bright dust filaments and cavities" loading="lazy" decoding="async">
+      <span class="research-scale-bar" style="--scale-length: 19.61%">≈ 20 pc</span>
+    </a>
+    <figcaption>
+      <strong>Cygnus X · A star-forming complex</strong>
+      <span>Spitzer IRAC/MIPS · 3.6, 4.5, 8 and 24 µm</span>
+      <span>Image credit <a href="https://www.spitzer.caltech.edu/image/ssc2012-02a-stars-brewing-in-cygnus-x">NASA/JPL-Caltech/Harvard-Smithsonian CfA</a> · Cropped</span>
+    </figcaption>
+  </figure>
+  <figure>
+    <a class="research-scale-image" href="{{ '/assets/research-scales/s144-spitzer-8um.webp' | relative_url }}">
+      <img src="{{ '/assets/research-scales/s144-spitzer-8um.webp' | relative_url }}" width="1200" height="1000" alt="Spitzer infrared image of S144 showing a bright ring around a compact central source" loading="lazy" decoding="async">
+      <span class="research-scale-bar" style="--scale-length: 21.82%">1 pc</span>
+    </a>
+    <figcaption>
+      <strong>S144 in RCW 79 · A bubble around a massive star</strong>
+      <span>Spitzer/IRAC · 8 µm</span>
+      <span>Data <a href="https://irsa.ipac.caltech.edu/data/SPITZER/GLIMPSE/">NASA/IPAC Infrared Science Archive · GLIMPSE</a></span>
+      <a href="{{ '/CII-deficit-in-RCW79/' | relative_url }}">Read about S144 in [C II]</a>
+    </figcaption>
+  </figure>
 </div>
 
 ### Research projects
 
-I am a member of [SFB 1601](https://sfb1601.astro.uni-koeln.de/), a Collaborative Research Centre at the University of Cologne. In [Project B2](https://sfb1601.astro.uni-koeln.de/projects/projectb/b2/), we use velocity-resolved atomic and molecular spectroscopy to study how massive stars affect the gas around them.
+I am a member of the [FEEDBACK](https://astro.uni-koeln.de/riechers/research/feedback) [consortium](https://feedback.astro.umd.edu/index.html). The project used the upGREAT heterodyne receiver on SOFIA (Stratospheric Observatory for Infrared Astronomy) to map the 158 µm [C II] line in Galactic molecular clouds. SOFIA was a flying observatory with a 2.7-meter telescope aboard a modified Boeing 747SP. FEEDBACK studies the interaction of massive stars with their environment (stellar feedback) in a sample of 11 sources, from regions with single OB stars to rich young star clusters and mini-starbursts.
 
-I am also a member of the [FEEDBACK consortium](https://astro.uni-koeln.de/riechers/research/feedback). The project used upGREAT aboard the Stratospheric Observatory for Infrared Astronomy (SOFIA), a former airborne observatory that carried a 2.7-m telescope on a modified Boeing 747SP, to map the 158 µm [C II] line and study how massive stars interact with their surroundings.
+I am also a member of NASA's Astrophysics Stratospheric Telescope for High Spectral Resolution Observations at Submillimeter-wavelengths ([ASTHROS](https://www.jpl.nasa.gov/missions/asthros/)) high-altitude balloon mission, with one main science goal to study stellar feedback in the Milky Way and other galaxies.
 
-I am part of the NASA balloon missions [ASTHROS](https://www.jpl.nasa.gov/missions/asthros/), which will study stellar feedback, and [GUSTO](https://science.nasa.gov/mission/gusto/), which maps atomic line emission from interstellar gas.
+Finally, I am a member of the University of Cologne [Collaborative Research Center (CRC1601)](https://sfb1601.astro.uni-koeln.de/), [Project B2](https://sfb1601.astro.uni-koeln.de/projects/projectb/b2/), which studies massive-star feedback and its gaseous environments using velocity-resolved atomic and molecular spectroscopy.
+
+{% comment %}
+[GUSTO](https://science.nasa.gov/mission/gusto/) is a NASA balloon mission that maps atomic line emission from interstellar gas.
+{% endcomment %}
 
 A selection of my research interests is presented at the <a href="{{ "https://eduard-keilmann.github.io/research/" | absolute_url }}">research</a> page. My publications as first author and co-author are listed <!--[here](publications.md)--> <a href="{{ "https://eduard-keilmann.github.io/publications/" | absolute_url }}">here</a>, while my resume/CV can be found [here](assets/CV_Lebenslauf_Eduard_Keilmann_research_Englisch.pdf). 
 If you are interested in a little more personal information about me, you can find some <a href="{{ "https://eduard-keilmann.github.io/about/" | absolute_url }}">here</a>. <!--[here](about_me.md).-->

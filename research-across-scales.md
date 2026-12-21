@@ -32,7 +32,29 @@ The maps share an angular resolution of 18.2″, or about 75 pc at M33’s dista
 ### From a cloud complex to a single bubble
 
 <div class="research-figure-grid research-figure-grid--pair">
-  {% include galactic-research-figures.html %}
+  <figure>
+    <div class="research-scale-image">
+      <img src="{{ '/assets/research-scales/cygnus-x-herschel.webp' | relative_url }}" width="1200" height="1000" alt="Bright dust filaments in a far-infrared view of the Cygnus X star-forming complex" loading="lazy" decoding="async">
+      <span class="research-scale-bar" style="--scale-length: 30.28%">≈ 20 pc</span>
+    </div>
+    <figcaption>
+      <strong>Cygnus X · A star-forming complex</strong>
+      <span>Herschel PACS/SPIRE · 70, 160 and 250 µm</span>
+      <span>Image credit <a href="https://www.esa.int/ESA_Multimedia/Images/2012/05/Herschel_s_swan">© ESA/PACS/SPIRE/Martin Hennemann &amp; Frédérique Motte, Laboratoire AIM Paris-Saclay, CEA/Irfu – CNRS/INSU – Univ. Paris Diderot, France</a> · Cropped</span>
+    </figcaption>
+  </figure>
+  <figure>
+    <div class="research-scale-image">
+      <img src="{{ '/assets/research-scales/s144-spitzer-8um.webp' | relative_url }}" width="1200" height="1000" alt="Spitzer infrared image of S144 showing a bright ring around a compact central source" loading="lazy" decoding="async">
+      <span class="research-scale-bar" style="--scale-length: 21.82%">1 pc</span>
+    </div>
+    <figcaption>
+      <strong>S144 in RCW 79 · A bubble around a massive star</strong>
+      <span>Spitzer/IRAC · 8 µm</span>
+      <span>Data <a href="https://irsa.ipac.caltech.edu/data/SPITZER/GLIMPSE/">NASA/IPAC Infrared Science Archive · GLIMPSE</a></span>
+      <a href="{{ '/CII-deficit-in-RCW79/' | relative_url }}">Read about S144 in [C II]</a>
+    </figcaption>
+  </figure>
 </div>
 
 The Herschel view of **Cygnus X** shows where dust is concentrated across a star-forming complex in the Milky Way. Spectral lines add information about how the gas moves. In the [Diamond Ring study]({{ '/The-Diamond-Ring-in-Cygnus-X/' | relative_url }}), we used velocity-resolved [C II] spectra to study an expanding ring within the complex.
