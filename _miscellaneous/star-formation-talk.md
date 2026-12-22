@@ -1,5 +1,5 @@
 ---
-title: "Why don’t more stars form?"
+title: "Why do more stars not form?"
 layout: miscellaneous-post
 order: 56
 description: "An introduction to stellar nurseries and what limits star formation, with a recording of my public talk in German."

@@ -4,7 +4,7 @@ permalink: "/miscellaneous/"
 layout: page
 ---
 
-I like binding books by hand, so I wrote a small tool to get the pages in the right order before printing. There’s also an air-quality dashboard, a couple of games you can play in your browser, and a few things from astronomy that are easier to show than explain.
+I like binding books by hand, so I wrote a small tool to get the pages in the right order before printing. There is also an air-quality dashboard, a couple of games you can play in your browser, and a few things from astronomy that are easier to show than explain.
 
 {% assign projects = site.miscellaneous | sort: "order" %}
 <ul class="miscellaneous-index">

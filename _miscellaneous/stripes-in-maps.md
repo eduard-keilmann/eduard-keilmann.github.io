@@ -36,5 +36,5 @@ For this example, I started with a synthetic cloud map and added vertical offset
 <details class="miscellaneous-demo">
   <summary>See why the correction failed</summary>
   {% include miscellaneous-image.html src="/assets/miscellaneous/stripe-residual.png" alt="Corrected map minus the true cloud, showing a residual band at the cloud’s position" %}
-  <p>The correction subtracts the estimated offsets from the flagged columns. In this example it catches 8 of the 12 injected columns and flags 46 other columns. It mistakes part of the cloud for a stripe. The mean absolute error across the map rises from 0.035 to 0.148 intensity units. With real observations I don’t know the true cloud in advance, so preserving the signal is a separate check.</p>
+  <p>The correction subtracts the estimated offsets from the flagged columns. In this example it catches 8 of the 12 injected columns and flags 46 other columns. It mistakes part of the cloud for a stripe. The mean absolute error across the map rises from 0.035 to 0.148 intensity units. With real observations I do not know the true cloud in advance, so preserving the signal is a separate check.</p>
 </details>

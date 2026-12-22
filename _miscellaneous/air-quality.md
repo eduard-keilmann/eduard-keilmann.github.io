@@ -1,5 +1,5 @@
 ---
-title: "What’s in the air around us?"
+title: "What is in the air around us?"
 layout: miscellaneous-post
 order: 20
 description: "A dashboard for exploring local air quality, nearby sensors, and how the readings change over time."
@@ -20,7 +20,7 @@ I built AirQualityWeb as a full-stack project, with a React dashboard and a Pyth
 
 ## Forecasting particulate matter
 
-AirQualityWeb will soon offer particulate-matter forecasts using a machine learning model I developed and trained. I’ll use backtests on historical measurements to check how well the model predicts later readings using the information that would have been available at the time.
+AirQualityWeb will soon offer particulate-matter forecasts using a machine learning model I developed and trained. I will use backtests on historical measurements to check how well the model predicts later readings using the information that would have been available at the time.
 
 ## Where does the reading come from?
 
