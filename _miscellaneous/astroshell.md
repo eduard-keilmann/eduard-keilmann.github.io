@@ -5,7 +5,22 @@ order: 35
 description: "My Python library for comparing astronomical maps and spectra, tracking correlated noise and mapping gas and dust in star-forming regions."
 ---
 
-I built **Astroshell** to compare observations of interstellar gas and dust from different telescopes. I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
+<!-- old fomrulations
+
+####
+
+I built **Astroshell** as a Python library for several stages of astrophysical data analysis. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modelling how it emits and absorbs radiation.
+
+- **Spectra and data cubes.** Smooth spectra along the spectral axis, detect signals automatically, and make channel maps or position–velocity (PV) cuts. A channel map shows where emission appears in a selected velocity interval. A PV cut shows how the velocity structure changes along a path across the sky.
+- **Dust and gas maps.** Apply the spatial-decomposition method from my M33 study, which combines column-density maps at different resolutions using convolutions to recover finer structure. [M33 paper, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4)
+- **Physical modelling.** Work with surrogate models, perform energy calculations, and model thermal emission with blackbody and greybody models.
+- **Additional analysis tools.** Convert coordinates and physical units, compute statistics, and use dendrograms to identify structures and estimate their masses.
+- In [M33](https://arxiv.org/html/2406.03601v2#S3.SS4), I combined column-density maps at different resolutions to recover finer structure through spatial decomposition.
+- **Spectral-line modelling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
+
+##### -->
+
+I built **Astroshell** as a Python library for several stages of astrophysical data analysis and to study and model observations of interstellar gas and dust from different telescopes. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modelling how it emits and absorbs radiation. For example, I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
 
 ## How I analyse maps and spectra
 
