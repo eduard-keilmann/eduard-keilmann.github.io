@@ -7,6 +7,14 @@ description: "My Python library for comparing astronomical maps and spectra, tra
 
 I built **Astroshell** to compare observations of interstellar gas and dust from different telescopes. I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
 
+## How I analyse maps and spectra
+
+- **Spectra and data cubes.** Where does the gas emit, and how does it move? I smooth spectra to a common resolution and detect peaks and continuous signal intervals across a cube. Channel maps show emission in selected velocity ranges. Position–velocity (PV) cuts trace changes along a path on the sky. Animating a moving or rotating cut reveals how the velocity pattern changes across a region.
+- **Dust and gas maps.** In [my M33 study, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4), I combined column-density maps at different resolutions to recover finer structure. This spatial decomposition uses maps of dust opacity (κ) and emissivity index (β). I also estimate gas column densities under the assumption of local thermodynamic equilibrium (LTE).
+- **Spectral-line modelling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
+- **Physical modelling.** I use blackbody and greybody spectra to model thermal emission and work with surrogate models. To study stellar feedback, I calculate thermal pressure, dynamical ages and the energy and momentum supplied by stellar winds.
+- **Additional analysis tools.** I use dendrograms to identify structures and measure their sizes and masses. I deproject galaxy maps, study radial trends, make RGB composites, segment images and inspect Fourier power spectra. Other tools cover coordinate and unit conversions, statistics and regression.
+
 ## Matching two observations
 
 Suppose one map has a 15-arcsecond beam and another a 30-arcsecond beam. If I [smooth the sharper map first and then reproject it](https://learn.astropy.org/tutorials/SpectralCubeReprojectExample.html), the change of grid can blur it further. Astroshell passes synthetic point sources through both steps and calibrates the smoothing for a 30-arcsecond beam **on the final grid**.
@@ -26,21 +34,5 @@ I compared Astroshell with two **GILDAS CLASS** workflows using different Gaussi
 ## Mapping gas and dust
 
 My Python implementation of [point process mapping (PPMAP)](https://doi.org/10.1093/mnras/stv2248) uses Herschel images at five wavelengths to map how much molecular hydrogen is associated with dust at different temperatures. It accounts for each band’s angular response. I check the reconstruction by adding artificial sources with known properties and measuring how well the method recovers them.
-
-## Other applications
-
-- **Stellar feedback and gas dynamics.** I estimate gas column densities assuming local thermodynamic equilibrium (LTE). I also calculate thermal pressure, dynamical ages and the energy and momentum supplied by stellar winds.
-- **Structure and geometry.** I measure masses and sizes of structures in dendrograms, deproject coordinates in galaxy maps and study radial trends with galactocentric distance.
-- **Images and spectra.** I make RGB composites, segment images, inspect Fourier power spectra and model blackbody emission. The library also includes coordinate and unit conversions, statistics and regression.
-
-## From my research projects
-
-Several of my research workflows still live in separate projects.
-
-- In [M33](https://arxiv.org/html/2406.03601v2#S3.SS4), I combined column-density maps at different resolutions to recover finer structure through spatial decomposition.
-- **Spectral-line modelling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
-- My other tools detect spectral signals and make channel maps of emission in selected velocity intervals.
-- Position–velocity diagrams show how gas velocity varies along a path across the sky. I animate a moving or rotating cut to follow the gas across a region.
-- I also work with surrogate models and greybody spectra.
 
 [Astroshell on GitHub](https://github.com/eduard-keilmann/astroshell) (currently private)
