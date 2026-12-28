@@ -9,7 +9,9 @@ An astronomical map can contain patterns introduced by the way it was observed o
 
 ## Astro PCA Data Reduction on RCW 49
 
-I built **Astro PCA Data Reduction** to clean three-dimensional astronomical spectral cubes. It uses principal component analysis (PCA) to model and subtract unwanted baseline structure. The tool can identify channels with line emission automatically and corrects the baseline across the full spectrum, including those channels. In one workflow I can go from a FITS cube to a cleaned cube and an integrated-intensity map, with diagnostics to check how the correction affected the signal.
+I built **Astro PCA Data Reduction** to model and subtract unwanted baseline structure in **3D FITS cubes** using principal component analysis (PCA). For observations supplied as **raw spectral files**, I developed a PCA workflow optimised for that input format.
+
+The tool can identify channels with line emission automatically and correct the baseline across the full spectrum, including those channels. For a FITS cube, I can also produce an integrated-intensity map and check how the correction affected the signal.
 
 Tests with synthetic cubes check that the baseline gets flatter, the line flux in the brightest regions stays close to the known input, and the recovered integrated-intensity map is closer to the reference.
 
