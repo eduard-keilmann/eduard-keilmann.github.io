@@ -29,7 +29,7 @@ The mean baseline-channel RMS across the mapped pixels drops from **1.121 K to 0
   <summary>Average spectrum, channel statistics, and local examples</summary>
   {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/average_spectra.webp" alt="Spatially averaged spectra of M17 before and after PCA correction with nearly overlapping line peaks" caption="The spatially averaged [C II] spectrum before and after correction." %}
   {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/channel_statistics.webp" alt="Spatial mean and RMS at each velocity channel before and after correction" caption="Spatial mean intensity and spatial RMS as functions of velocity." %}
-  {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/characteristic_spectra.webp" alt="Before-and-after spectra for centre, edge, bright-source, and noisy pixels" caption="Four examples show the correction at the centre, at an edge, at a bright source, and at a noisy pixel." %}
+  {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/characteristic_spectra.webp" alt="Before-and-after spectra for center, edge, bright-source, and noisy pixels" caption="Four examples show the correction at the center, at an edge, at a bright source, and at a noisy pixel." %}
   {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/rms_histogram.webp" alt="Histogram of per-pixel baseline RMS before and after PCA correction" caption="Distribution of baseline-channel RMS across the map before and after correction." %}
 </details>
 

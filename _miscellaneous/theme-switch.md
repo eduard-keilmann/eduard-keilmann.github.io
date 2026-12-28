@@ -12,4 +12,4 @@ The theme switch at the top of the site shows a black hole in light mode. Click 
   {% include miscellaneous-image.html src="/assets/light-theme-protostar.webp" alt="Glowing protostar surrounded by a disk" caption="Switch to light mode" %}
 </div>
 
-The red used for the site title, navigation links, and linked headings is `#BF0E34`, the red I used for headings in my [dissertation](https://kups.ub.uni-koeln.de/78534/). It has the same RGB value in both themes. Switching between them is an easy way to see how much the background changes the way the same colour looks.
+The red used for the site title, navigation links, and linked headings is `#BF0E34`, the red I used for headings in my [dissertation](https://kups.ub.uni-koeln.de/78534/). It has the same RGB value in both themes. Switching between them is an easy way to see how much the background changes the way the same color looks.

@@ -28,4 +28,4 @@ A map gives the number some context. I can see where a sensor is, how far it is 
 
 The dashboard combines air-quality readings from providers including Sensor.Community, OpenAQ, and Germany’s Environment Agency (UBA), with weather data from Open-Meteo.
 
-The backend normalizes pollutant concentrations to micrograms per cubic metre (µg/m³). For the air-quality index (AQI), it then converts each concentration to the unit required by the pollutant’s thresholds under the selected standard. For example, the US EPA uses parts per billion (ppb) for nitrogen dioxide and parts per million (ppm) for ozone. The highest available pollutant sub-index determines the overall AQI.
+The backend normalizes pollutant concentrations to micrograms per cubic meter (µg/m³). For the air-quality index (AQI), it then converts each concentration to the unit required by the pollutant’s thresholds under the selected standard. For example, the US EPA uses parts per billion (ppb) for nitrogen dioxide and parts per million (ppm) for ozone. The highest available pollutant sub-index determines the overall AQI.
