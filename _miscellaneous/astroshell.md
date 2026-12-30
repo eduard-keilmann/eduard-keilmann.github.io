@@ -22,9 +22,10 @@ I built **Astroshell** as a Python library for several stages of astrophysical d
 
 I built **Astroshell** as a Python library for several stages of astrophysical data analysis and to study and model observations of interstellar gas and dust from different telescopes. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modeling how it emits and absorbs radiation. For example, I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
 
-## How I analyse maps and spectra
+## How I analyze maps and spectra
 
 - **Spectra and data cubes.** Where does the gas emit, and how does it move? I smooth spectra to a common resolution and detect peaks and continuous signal intervals across a cube. Channel maps show emission in selected velocity ranges. Position–velocity (PV) cuts trace changes along a path on the sky. Animating a moving or rotating cut reveals how the velocity pattern changes across a region.
+- **Expanding shells.** I use channel maps and position–velocity cuts to identify shell candidates, estimate their expansion speeds, and test whether overlapping gas clouds could explain the observed emission.
 - **Dust and gas maps.** In [my M33 study, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4), I combined column-density maps at different resolutions to recover finer structure. This spatial decomposition uses maps of dust opacity (κ) and emissivity index (β). I also estimate gas column densities under the assumption of local thermodynamic equilibrium (LTE).
 - **Spectral-line modeling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
 - **Physical modeling.** I use blackbody and graybody spectra to model thermal emission and work with surrogate models. To study stellar feedback, I calculate thermal pressure, dynamical ages and the energy and momentum supplied by stellar winds.
