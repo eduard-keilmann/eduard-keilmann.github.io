@@ -1,5 +1,5 @@
 ---
-title: "Astroshell"
+title: "AstroShell"
 layout: miscellaneous-post
 order: 35
 description: "My Python library for comparing astronomical maps and spectra, tracking correlated noise and mapping gas and dust in star-forming regions."
@@ -20,12 +20,14 @@ I built **Astroshell** as a Python library for several stages of astrophysical d
 
 ##### -->
 
-I built **Astroshell** as a Python library for several stages of astrophysical data analysis and to study and model observations of interstellar gas and dust from different telescopes. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modeling how it emits and absorbs radiation. For example, I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
+{% include miscellaneous-image.html src="/assets/miscellaneous/astroshell-logo.svg" max_width="24rem" alt="AstroShell logo" %}
+
+I built **AstroShell** as a Python library for several stages of astrophysical data analysis and to study and model observations of interstellar gas and dust from different telescopes. Its routines cover everything from preparing FITS maps and spectra to examining the motions of gas and modeling how it emits and absorbs radiation. For example, I want to know which structures survive a change in resolution and how precisely I can still measure a spectral line.
 
 ## How I analyze maps and spectra
 
-- **Spectra and data cubes.** Where does the gas emit, and how does it move? I use beam convolution to bring maps to a common spatial resolution and smooth spectra to a common spectral resolution. Astroshell calibrates both steps to account for the extra blur from regridding, reprojection, and spectral rebinning, then checks the final resolutions against the targets. I detect peaks and continuous signal intervals across a cube. Channel maps show emission in selected velocity ranges. Position–velocity (PV) cuts trace changes along a path on the sky. Animating a moving or rotating cut reveals how the velocity pattern changes across a region.
-- **Expanding shells.** Astroshell automatically detects shell candidates in integrated intensity maps and velocity channels and estimates their centers, radii, systemic velocities, and expansion speeds. I developed models for optically thin shells, inclined rings, and radiative transfer through layered spherical shells (including optically thick walls and self-absorption). Astroshell convolves the simulated emission with the telescope beam and spectral response, then integrates it over each velocity channel. I use position–velocity cuts and additional tracers to test whether overlapping gas clouds can explain the emission.
+- **Spectra and data cubes.** Where does the gas emit, and how does it move? I use beam convolution to bring maps to a common spatial resolution and smooth spectra to a common spectral resolution. AstroShell calibrates both steps to account for the extra blur from regridding, reprojection, and spectral rebinning, then checks the final resolutions against the targets. I detect peaks and continuous signal intervals across a cube. Channel maps show emission in selected velocity ranges. Position–velocity (PV) cuts trace changes along a path on the sky. Animating a moving or rotating cut reveals how the velocity pattern changes across a region.
+- **Expanding shells.** AstroShell automatically detects shell candidates in integrated intensity maps and velocity channels and estimates their centers, radii, systemic velocities, and expansion speeds. I developed models for optically thin shells, inclined rings, and radiative transfer through layered spherical shells (including optically thick walls and self-absorption). AstroShell convolves the simulated emission with the telescope beam and spectral response, then integrates it over each velocity channel. I use position–velocity cuts and additional tracers to test whether overlapping gas clouds can explain the emission.
 - **Dust and gas maps.** In [my M33 study, Sect. 3.4](https://arxiv.org/html/2406.03601v2#S3.SS4), I combined column-density maps at different resolutions to recover finer structure. This spatial decomposition uses maps of dust opacity (κ) and emissivity index (β). I also estimate gas column densities under the assumption of local thermodynamic equilibrium (LTE).
 - **Spectral-line modeling.** Use a two-layer, multicomponent radiative-transfer model to represent emission and absorption from multiple velocity components in foreground and background gas. I used this approach to interpret self-absorbed [C II] spectra in RCW 79. [RCW 79 paper, Appendix B](https://arxiv.org/html/2504.08976v3#A2)
 - **Physical modeling.** I use blackbody and graybody spectra to model thermal emission and work with surrogate models. To study stellar feedback, I calculate thermal pressure, dynamical ages and the energy and momentum supplied by stellar winds.
@@ -33,22 +35,22 @@ I built **Astroshell** as a Python library for several stages of astrophysical d
 
 ## Matching two observations
 
-Suppose one map has a 15-arcsecond beam and another a 30-arcsecond beam. If I [smooth the sharper map first and then reproject it](https://learn.astropy.org/tutorials/SpectralCubeReprojectExample.html), the change of grid can blur it further. Astroshell passes synthetic point sources through both steps and calibrates the smoothing for a 30-arcsecond beam **on the final grid**.
+Suppose one map has a 15-arcsecond beam and another a 30-arcsecond beam. If I [smooth the sharper map first and then reproject it](https://learn.astropy.org/tutorials/SpectralCubeReprojectExample.html), the change of grid can blur it further. AstroShell passes synthetic point sources through both steps and calibrates the smoothing for a 30-arcsecond beam **on the final grid**.
 
 Both steps also work separately on regular FITS maps and cubes with circular beams. The spatial routines account for missing pixels, and beam matching can rescale intensities in Jy per beam when the beam area changes.
 
-For spectra, Astroshell accounts for the extra broadening from rebinning. An experimental method aims to preserve a line’s intensity-weighted velocity. For shifts between channel grids I can use linear or Kaiser-windowed sinc interpolation. Sampling and aliasing checks help me choose a grid.
+For spectra, AstroShell accounts for the extra broadening from rebinning. An experimental method aims to preserve a line’s intensity-weighted velocity. For shifts between channel grids I can use linear or Kaiser-windowed sinc interpolation. Sampling and aliasing checks help me choose a grid.
 
 ## How reliable are the measurements?
 
-Smoothing makes neighbouring channels share noise. Treating them as independent can make a line measurement look more precise than it is. Astroshell propagates the **covariance between spectral channels** into uncertainties on integrated intensities and fitted line parameters.
+Smoothing makes neighbouring channels share noise. Treating them as independent can make a line measurement look more precise than it is. AstroShell propagates the **covariance between spectral channels** into uncertainties on integrated intensities and fitted line parameters.
 
 Noise estimates are available per map, image tile or spectrum. I use the median absolute deviation, sigma clipping, biweight or channel differences, with a Fourier check for white noise.
 
-I compared Astroshell with two **GILDAS CLASS** workflows using different Gaussian kernel widths, one conventional and one calibrated by Astroshell. Of 177 synthetic cases, 78 yielded spectra from all three workflows under the original test criteria. Astroshell came closest to the requested line width in all 78 and to the reference Gaussian profile in 71.
+I compared AstroShell with two **GILDAS CLASS** workflows using different Gaussian kernel widths, one conventional and one calibrated by AstroShell. Of 177 synthetic cases, 78 yielded spectra from all three workflows under the original test criteria. AstroShell came closest to the requested line width in all 78 and to the reference Gaussian profile in 71.
 
 ## Mapping gas and dust
 
 My Python implementation of [point process mapping (PPMAP)](https://doi.org/10.1093/mnras/stv2248) uses Herschel images at five wavelengths to map how much molecular hydrogen is associated with dust at different temperatures. It accounts for each band’s angular response. I check the reconstruction by adding artificial sources with known properties and measuring how well the method recovers them.
 
-[Astroshell on GitHub](https://github.com/eduard-keilmann/astroshell) (currently private)
+[AstroShell on GitHub](https://github.com/eduard-keilmann/astroshell) (currently private)
