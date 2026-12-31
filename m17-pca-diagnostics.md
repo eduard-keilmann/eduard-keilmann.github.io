@@ -1,11 +1,11 @@
 ---
-title: "Astro PCA Data Reduction on M17"
+title: "AstroSpectra PCA on M17"
 layout: miscellaneous-post
 permalink: /miscellaneous/m17-pca-diagnostics/
 description: "Before-and-after maps, spectra, and baseline diagnostics for PCA correction of [C II] observations of M17."
 ---
 
-I ran **Astro PCA Data Reduction** on a [C II] spectral cube of M17 from the [SOFIA FEEDBACK survey](https://irsa.ipac.caltech.edu/data/SOFIA/docs/data/selected-highlights-data-archive/star-formation/new-c-ii-maps-massive-star-formation-regions/index.html). Here I compare the cube that went into the PCA step with the corrected cube. The maps show where the correction made a difference, and the spectra show what changed along the velocity axis.
+I ran **AstroSpectra PCA** on a [C II] spectral cube of M17 from the [SOFIA FEEDBACK survey](https://irsa.ipac.caltech.edu/data/SOFIA/docs/data/selected-highlights-data-archive/star-formation/new-c-ii-maps-massive-star-formation-regions/index.html). Here I compare the cube that went into the PCA step with the corrected cube. The maps show where the correction made a difference, and the spectra show what changed along the velocity axis.
 
 ## Integrated [C II] emission
 
@@ -41,4 +41,4 @@ The mean baseline-channel RMS across the mapped pixels drops from **1.121 K to 0
   {% include miscellaneous-image.html src="/assets/miscellaneous/m17-pca-diagnostics/explained_variance.webp" alt="Explained variance of the eight PCA components, shown individually and cumulatively" caption="The fraction of variance explained by each PCA component and by the components together." %}
 </details>
 
-[Back to the Astro PCA Data Reduction post]({{ '/miscellaneous/stripes-in-maps/' | relative_url }})
+[Back to the AstroSpectra PCA post]({{ '/miscellaneous/stripes-in-maps/' | relative_url }})
