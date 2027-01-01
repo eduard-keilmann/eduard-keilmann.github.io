@@ -54,3 +54,7 @@ I compared AstroShell with two **GILDAS CLASS** workflows using different Gaussi
 My Python implementation of [point process mapping (PPMAP)](https://doi.org/10.1093/mnras/stv2248) uses Herschel images at five wavelengths to map how much molecular hydrogen is associated with dust at different temperatures. It accounts for each band’s angular response. I check the reconstruction by adding artificial sources with known properties and measuring how well the method recovers them.
 
 [AstroShell on GitHub](https://github.com/eduard-keilmann/astroshell) (currently private)
+
+## Why AstroShell?
+
+“Astro” stands for astrophysics. I chose “Shell” because I pictured a seashell holding my collection of analysis tools. In the logo, the curved ribs and hinge of a scallop shell also trace the outline of an expanding shell of gas around an H II region. The pearl inside represents the tools I’ve gathered in AstroShell and doubles as the star that ionizes the surrounding gas.
