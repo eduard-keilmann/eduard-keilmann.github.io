@@ -57,4 +57,4 @@ My Python implementation of [point process mapping (PPMAP)](https://doi.org/10.1
 
 ## Why AstroShell?
 
-“Astro” stands for astrophysics. I chose “Shell” because I pictured a seashell holding my collection of analysis tools. In the logo, the curved ribs and hinge of a scallop shell also trace the outline of an expanding shell of gas around an H II region. The pearl inside represents the tools I’ve gathered in AstroShell and doubles as the star that ionizes the surrounding gas.
+“Astro” stands for astrophysics. I chose “Shell” because I pictured a seashell holding my collection of analysis tools. In the logo, the curved ribs and hinge of a scallop shell also trace the outline of an expanding shell of gas around an H II region, inspired by RCW 79. The pearl inside represents the tools I’ve gathered in AstroShell and doubles as the star that ionizes the surrounding gas.
